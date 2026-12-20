@@ -1,5 +1,5 @@
 
-name: Build Character AI APK
+name: Character AI APK Builder
 
 on:
   workflow_dispatch:
